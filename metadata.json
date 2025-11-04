@@ -1,0 +1,5 @@
+{
+  "name": "الحٌس لتساوي الأسطر",
+  "description": "A web application to justify Arabic text by intelligently inserting Kashida characters to make lines of equal visual width, with options for exporting and customization.",
+  "requestFramePermissions": []
+}
